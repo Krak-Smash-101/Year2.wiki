@@ -25,5 +25,5 @@ Stop
 
 ![Not My Image](https://git-for-windows.github.io/img/git_logo.png).
 
-**This text is bold text**  
+>**This text is bold text**  
 *This text is italicized*  
