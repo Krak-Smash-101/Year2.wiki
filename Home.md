@@ -6,7 +6,8 @@ Welcome to the Year2 wiki!
 
 **Software Quality Assurance** encompasses the entire **software development** life cycle and the goal is to ensure that the development and/or maintenance processes are *continuously* improved to produce products that meet specifications/requirements. Along with this Software is a global entity. 
 
->**Software Quality Assurance** encompasses the entire software development life cycle and the goal is to ensure that the development and/or maintenance processes are *continuously* improved to produce products that meet >>>specifications/requirements. ~~Along with this Software is a global entity~~
+>**Software Quality Assurance** encompasses the entire software development life cycle and the goal is to ensure that the development and/or maintenance processes are *continuously* improved to produce products that meet.
+>>specifications/requirements. ~~Along with this Software is a global entity~~
 
 [Holiday](http://assemble.io/docs/Cheatsheet-Markdown.html "Visit Holidays!!")
 
